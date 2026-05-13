@@ -6,9 +6,9 @@
 *{
     margin:0;
     font-family: "Open Sans", sans-serif;
-    color: var(--white);
-    list-style: none;
+    color: var(--cassé);
     text-decoration: none;
+    list-style: none;
 }
 
 :root{
@@ -17,18 +17,25 @@
     --white: #fff;
     --black: #000;
     --vertdeau: #2CC1AA;
+    --cassé: #F7FFF2;
 }
 
-h1, h2, h3{
-    font-family: "Raleway", sans-serif;;
+h1, h2{
+    font-family: "Raleway", sans-serif;
+    font-weight: 700;
+    font-size: 36px;
 }
-
+h3{
+    font-family: "Raleway", sans-serif;
+    font-weight: 700;
+    font-size: 21px;
+}
 .m-width{
     max-width: 1440px;
     margin:auto;
 }
 .contact-btn{
-    color: var(--white);
+    color: var(--cassé);
     background-color: var(--orange);
     cursor: pointer;
     padding:5px;
@@ -126,6 +133,7 @@ Main{
     #john{
         display: grid;
         grid-template-columns: repeat(2,1fr);
+        padding: 40px 0;
         article{
             height: 100%;
             width: 75%;
@@ -140,11 +148,89 @@ Main{
                 display: none;
             }
             label{
-                padding: 10px 10px 20px 10px;
+                padding: 10px;
             }
         }
         img{
             width:100%;
+        }
+    }
+    #ma-formation{
+        padding:60px 0;
+        h2{
+            text-align: center;
+        }
+        >div{
+            max-width: 1140px;
+            margin:auto;
+        }
+        #dev{
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            align-items: center;
+            padding: 60px 0;
+            img{
+                width:110%
+            }
+            div{
+                background-color: var(--orange);
+                position: relative;
+                padding:20px;
+                display: flex;
+                flex-direction: column;
+                width: 105%;
+                right: 60px;
+                h3{
+                    padding:20px 0;
+                }
+                a{
+                    padding: 10px 15px;
+                    background-color: black;
+                    border: 1px solid;
+                    align-self: center;
+                    position: absolute;
+                    bottom: -30px;
+                }
+            }
+        }
+        #dev2{
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            align-items: center;
+            padding: 60px 0;
+            img{
+                width:100%
+            }
+            div{
+                background-color: var(--orange);
+                position: relative;
+                padding:20px;
+                display: flex;
+                flex-direction: column;
+                width: 105%;
+                h3{
+                    padding:20px 0;
+                }
+                a{
+                    padding: 10px 15px;
+                    background-color: black;
+                    border: 1px solid;
+                    align-self: center;
+                    position: absolute;
+                    bottom: -30px;
+                }
+            }
+        }
+    }
+    #comp{
+        h2{
+            text-align: center;
+        }
+        >div{
+            display: flex;
+        }
+        summary{
+            cursor: pointer;
         }
     }
 }
