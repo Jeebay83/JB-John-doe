@@ -15,7 +15,7 @@
     --red: #E7174A;
     --orange: #FF9A16;
     --white: #fff;
-    --black: #000;
+    --black: #011826;
     --vertdeau: #2CC1AA;
     --cassé: #F7FFF2;
 }
@@ -40,20 +40,59 @@ h3{
     cursor: pointer;
     padding:5px;
     transition: all 0.3s ease-in-out;
-    &:hover{
+}
+.contact-btn:hover{
         background-color:var(--red);
         transition: all 0.3s ease-in-out;
     }
+
+
+.fade{
+    opacity: 0;
+    display: inline-block;
+    animation: apparition 0.8s ease forwards ;
 }
-
-
+.fade2{
+    opacity: 0;
+    display: inline-block;
+    animation: apparition2 0.8s ease forwards ;
+}
+.delay1{
+    animation-delay: 0.2s;
+}
+.delay2{
+    animation-delay: 0.4s;
+}
+.delay3{
+    animation-delay: 0.6s;
+}
+.delay4{
+    animation-delay: 0.8s;
+}
+.delay5{
+    animation-delay: 1s;
+}
+.delay6{
+    animation-delay: 1.2s;
+}
+.delay7{
+    animation-delay: 1.4s;
+}
+@keyframes apparition{
+    from{opacity: 0; transform: translateY(60px);}
+    to{opacity: 1; transform: translateY(0px);}
+}
+@keyframes apparition2{
+    from{opacity: 0; transform:scale(0.3) translateX(-300px)}
+    to{opacity: 1; transform: scale(1) translateX(0px);}
+}
 /* Header */
-
+header path{
+    fill:var(--orange);
+}
 header{
-    path{
-        color:var(--orange);
-    }
     background-color: var(--black);
+    padding: 0 15px;
     nav{
         position: relative;
     }
@@ -75,6 +114,11 @@ header{
         }
         a{
             color:var(--orange);
+            transition: all 0.3s ease-in-out;
+            &:hover{
+                color: var(--red);
+                transition: all 0.3s ease-in-out;
+            }
         }
     }
     #contactez-moi{
@@ -127,6 +171,14 @@ header{
 /* Main */
 Main{
     background-color: var(--black);
+    padding: 0 15px;
+    a{
+        transition: all 0.3s ease-in-out;
+        &:hover{
+            transition: all 0.3s ease-in-out;
+            background-color: var(--red);
+        }
+    }
     >div{
         padding:60px 0;
     }
@@ -137,10 +189,11 @@ Main{
         article{
             height: 100%;
             width: 75%;
+            position: relative;
             h1{
                 padding-bottom: 20px;
             }
-            p{
+            >p{
                 padding-bottom: 20px;
             }
             #contactez-moi2{
@@ -149,7 +202,60 @@ Main{
             label{
                 padding: 10px;
             }
+            .contact-menu2{
+                display: none;
+                flex-direction: column;
+                width: 300px;
+                position: absolute;
+                right: 30px;
+                top: 0;
+                h2{
+                    color:var(--black);
+                    font-size: 40px;
+                    background-color: beige;
+                    padding:15px 15px 0 15px;
+                    text-align: center;
+                }
+                form{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 15px;
+                    padding:15px;
+                    background-color: beige;
+                    p{
+                        background-color: var(--orange);
+                        padding: 10px;
+                    }
+                    button{
+                        background-color: var(--black);
+                        padding:5px;
+                        transition: all 0.3s ease-in-out;
+                        cursor: pointer;
+                        &:hover{
+                            background-color: var(--red);
+                            transition: all 0.3s ease-in-out;
+                        }
+                    }
+                }
+                input, textarea, p{
+                    color:var(--black)
+                }
+            }
+            #contactez-moi2:checked ~ .contact-menu2{
+                display:flex
+            }
+            .close{
+                align-self: flex-end;
+                cursor: pointer;
+                background-color: var(--orange);
+                transition: all 0.3s ease-in-out;
+                    &:hover{
+                        transition: all 0.3s ease-in-out;
+                        background-color: var(--red);
+                    }
+            }
         }
+
         img{
             width:100%;
         }
@@ -284,11 +390,10 @@ Main{
                 padding: 10px 20px;
     }
             }
-        }
         #divarticles{
             display:grid;
             grid-template-columns: 1fr 1fr 1fr;
-            gap: 40px;
+            gap: 60px;
             a{
                 position:absolute;
                 bottom: -70px;
@@ -324,7 +429,7 @@ Main{
                 padding: 10px;
             }
         }
-    
+    }
 }
 /* Footer */
 Footer{

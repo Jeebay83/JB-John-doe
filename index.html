@@ -16,15 +16,15 @@
             </div>
             <nav>
                 <ul>
-                    <li><a href="#" class="acc">Acceuil</a></li>
-                    <li><a href="#">Qui suis-je ?</a></li>
-                    <li><a href="#">Ma formation</a></li>
-                    <li><a href="#">Mes compétences</a></li>
-                    <li><a href="#">Mes projets</a></li>
+                    <li><a href="#" class="acc fade">Acceuil</a></li>
+                    <li><a href="#" class="fade delay1">Qui suis-je ?</a></li>
+                    <li><a href="#" class="fade delay2">Ma formation</a></li>
+                    <li><a href="#" class="fade delay3">Mes compétences</a></li>
+                    <li><a href="#" class="fade delay4">Mes projets</a></li>
                     <li>
                         <div class="contat">
                             <input type="checkbox" id="contactez-moi">
-                            <label for="contactez-moi" class="contact-btn">Contactez-moi</label>
+                            <label for="contactez-moi" class="contact-btn fade delay5">Contactez-moi</label>
                             <div class="contact-menu">
                                 <label for="contactez-moi" class="close"><i class="fa-solid fa-xmark"></i>
                                 </label>
@@ -48,7 +48,7 @@
     <main>
         <div class="m-width">
             <section id="john">
-                <article>
+                <article class="fade delay6">
                     <h1>John Doe - Développeur web et web mobile</h1>
                     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.Quasi minus, praesentium delectus asperiores molestiae omnis?
                     Atque totam vero, molestias nihil laborum, molestiae ex sint quam dignissimos exercitationem doloribus quod officiis?<br><br> Lorem ipsum dolor sit amet consectetur adipisicing elit. 
@@ -56,10 +56,26 @@
                     Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ducimus vero non minus velit enim id nam distinctio!Fugit optio sunt voluptate eligendi distinctio rem. Debitis deleniti adipisci unde non fugiat. <br><br>
                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam autem temporibus perferendis quidem sunt ullam, obcaecati non magnam ad saepe assumenda, cupiditate molestias doloremque beatae!<br>
                     Omnis autem aut voluptatibus voluptate?Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem, fugiat iste molestiae nihil non sunt aut quae modi nisi aspernatur dolor, quod possimus excepturi, quos qui itaque necessitatibus delectus suscipit.</p>
-                    <input type="checkbox" id="contactez-moi2">
-                    <label for="contactez-moi2" class="contact-btn">Contactez-moi</label>
+                    <div>
+                        <input type="checkbox" id="contactez-moi2">
+                        <label for="contactez-moi2" class="contact-btn">Contactez-moi</label>
+                        <div class="contact-menu2">
+                            <label for="contactez-moi2" class="close"><i class="fa-solid fa-xmark"></i>
+                            </label>
+                            <h2>Me contacter</h2>
+                            <form action="#">
+                                <p>Votre nom:</p>
+                                <input type="text" placeholder="Votre nom" required>
+                                <p>Votre email:</p>
+                                <input type="text" placeholder="Votre email" required>
+                                <p>Votre message:</p>
+                                <textarea name="message" id="mess" placeholder="Votre message" required></textarea>
+                                <button type="submit">Envoyer la demande</button>
+                            </form>
+                        </div>
+                    </div>
                 </article>
-                <img src="img/moi.png" alt="johndoepicture">
+                <img src="img/moi.png" alt="johndoepicture" class="fade2 delay7">
             </section>
             <section id="ma-formation">
                 <h2>Ma formation</h2>
