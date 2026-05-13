@@ -138,10 +138,9 @@ Main{
             height: 100%;
             width: 75%;
             h1{
-                padding: 20px 0;
+                padding-bottom: 20px;
             }
             p{
-                line-height: 1.8;
                 padding-bottom: 20px;
             }
             #contactez-moi2{
@@ -156,7 +155,7 @@ Main{
         }
     }
     #ma-formation{
-        padding:60px 0;
+        padding-top:60px;
         h2{
             text-align: center;
         }
@@ -170,7 +169,7 @@ Main{
             align-items: center;
             padding: 60px 0;
             img{
-                width:110%
+                width:100%
             }
             div{
                 background-color: var(--orange);
@@ -190,6 +189,11 @@ Main{
                     align-self: center;
                     position: absolute;
                     bottom: -30px;
+                    transition: all 0.3s ease-in-out;
+                    &:hover{
+                        transition: all 0.3s ease-in-out;
+                        background-color: var(--red);
+                    }
                 }
             }
         }
@@ -197,7 +201,7 @@ Main{
             display: grid;
             grid-template-columns: 1fr 2fr;
             align-items: center;
-            padding: 60px 0;
+            padding-top: 60px;
             img{
                 width:100%
             }
@@ -218,21 +222,109 @@ Main{
                     align-self: center;
                     position: absolute;
                     bottom: -30px;
+                    transition: all 0.3s ease-in-out;
+                    &:hover{
+                        transition: all 0.3s ease-in-out;
+                        background-color: var(--red);
+                    }
                 }
             }
         }
     }
     #comp{
+        padding-bottom: 60px;
         h2{
             text-align: center;
+            padding: 80px 0 40px 0;
         }
         >div{
-            display: flex;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            >div{
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+        details{
+            background-color: var(--cassé);
+            padding: 10px 0 2px 10px;
         }
         summary{
             cursor: pointer;
+            color:var(--orange);
+            display: inline-block;
+            border-bottom: 2px solid red;
+            padding-bottom: 6px;
+        }
+        ul{
+            display: flex;
+            flex-direction: column;
+            gap:10px;
+            padding:20px 0 20px 40px;
+        }
+        li{
+            color:var(--black);
+            list-style: circle;
+            li{
+                list-style: disc;
+            }
         }
     }
+    #projets{
+        padding-bottom: 40px;
+        #divprojets{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding:60px 0 120px 0;
+            a{
+                border: 1px solid;
+                padding: 10px 20px;
+    }
+            }
+        }
+        #divarticles{
+            display:grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 40px;
+            a{
+                position:absolute;
+                bottom: -70px;
+                border: 1px solid;
+                padding: 10px 20px;
+            }
+            article{
+                border: 1px solid;
+                padding: 30px 10px 0 10px;
+                position: relative;
+                img{
+                    width:100%;
+                    height: 180px;
+                }
+                h3{
+                    padding: 20px 0;
+                }
+            }
+            .front-end::before{
+                content: "Front-end";
+                position: absolute;
+                top: 30px;
+                left: 20px;
+                background-color: var(--black);
+                padding: 10px;
+            }
+            .back-end::before{
+                content: "Back-end";
+                position: absolute;
+                top: 30px;
+                left: 20px;
+                background-color: var(--black);
+                padding: 10px;
+            }
+        }
+    
 }
 /* Footer */
 Footer{

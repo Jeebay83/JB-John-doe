@@ -51,9 +51,9 @@
                 <article>
                     <h1>John Doe - Développeur web et web mobile</h1>
                     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.Quasi minus, praesentium delectus asperiores molestiae omnis?
-                    Atque totam vero, molestias nihil laborum, molestiae ex sint quam dignissimos exercitationem doloribus quod officiis?<br> Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                    Atque totam vero, molestias nihil laborum, molestiae ex sint quam dignissimos exercitationem doloribus quod officiis?<br><br> Lorem ipsum dolor sit amet consectetur adipisicing elit. 
                     Incidunt consequatur totam iusto? Voluptate nemo sint esse fuga corporis obcaecati nostrum non dolor. Ex sed, reprehenderit officiis facilis placeat quod aliquid? <br>
-                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ducimus vero non minus velit enim id nam distinctio!Fugit optio sunt voluptate eligendi distinctio rem. Debitis deleniti adipisci unde non fugiat. <br>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ducimus vero non minus velit enim id nam distinctio!Fugit optio sunt voluptate eligendi distinctio rem. Debitis deleniti adipisci unde non fugiat. <br><br>
                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam autem temporibus perferendis quidem sunt ullam, obcaecati non magnam ad saepe assumenda, cupiditate molestias doloremque beatae!<br>
                     Omnis autem aut voluptatibus voluptate?Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem, fugiat iste molestiae nihil non sunt aut quae modi nisi aspernatur dolor, quod possimus excepturi, quos qui itaque necessitatibus delectus suscipit.</p>
                     <input type="checkbox" id="contactez-moi2">
@@ -85,88 +85,120 @@
             <section id="comp">
                 <h2>Mes compétences</h2>
                 <div>
-                    <details>
-                        <summary>Langages de programmation</summary>
-                            <ul>
-                                <li>HTML</li>
-                                <li>CSS</li>
-                                <li>JavaScript</li>
-                                <li>TypeScript</li>
-                                <li>PHP</li>
-                                <li>Python</li>
-                            </ul>
-                    </details>
-                    <details>
-                        <summary>Frameworks et bibliothèques</summary>
-                            <ul>
-                                <li>Front-end
-                                    <ul>
-                                        <li>React.js</li>
-                                        <li>Angular</li>
-                                        <li>Vue.js</li>
-                                        <li>Jquery</li>
-                                        <li>Bootstrap</li>
-                                    </ul>
-                                </li>
-                                <li>Back-end
-                                    <ul>
-                                        <li>Note.js</li>
-                                        <li>Express.js</li>
-                                    </ul>
-                                </li>
-                            </ul>
-                    </details>
-                    <details>
-                        <summary>Bases de données</summary>
-                            <ul>
-                                <li>MySQL</li>
-                                <li>MongoDB</li>
-                                <li>SQLite</li>
-                            </ul>
-                    </details>
-                    <details>
-                        <summary>Outils de développement</summary>
-                            <ul>
-                                <li>Git et Github</li>
-                                <li>Babel</li>
-                                <li>Visual Studio Code</li>
-                            </ul>
-                    </details>
-                </div>
-                <div>
-                    <details>
-                        <summary>Conception Web</summary>
-                            <ul>
-                                <li>Responsive Web Design</li>
-                                <li>Connaissance des principes UX/UI</li>
-                                <li>Adobe XD / Figma / Sketch</li>
-                            </ul>
-                        <summary>Services Web</summary>
-                            <ul>
-                                <li>APIs Rest</li>
-                                <li>GraphQL</li>
-                            </ul>
-                        <summary>Sécurité</summary>
-                            <ul>
-                                <li>Principes de sécurité web (OWASP)</li>
-                                <li>Gestion des cession et des cookies</li>
-                                <li>Authentification et autorisations</li>
-                                <li>SSL/TLS</li>
-                            </ul>
-                        <summary>Autres compétences</summary>
-                            <ul>
-                                <li>Testing et débogage</li>
-                                <li>Performances et optimisation</li>
-                                <li>SEO</li>
-                                <li>Accessibilité web (WCAG)</li>
-                                <li>Gestion de projet et collaboration en équipe</li>
-                                <li>Veille technologique et apprentissage continu</li>
-                            </ul>
-                    </details>
+                    <div>
+                        <details name="accordion">
+                            <summary>Langages de programmation</summary>
+                                <ul>
+                                    <li>HTML</li>
+                                    <li>CSS</li>
+                                    <li>JavaScript</li>
+                                    <li>TypeScript</li>
+                                    <li>PHP</li>
+                                    <li>Python</li>
+                                </ul>
+                        </details>
+                        <details name="accordion">
+                            <summary>Frameworks et bibliothèques</summary>
+                                <ul>
+                                    <li>Front-end
+                                        <ul>
+                                            <li>React.js</li>
+                                            <li>Angular</li>
+                                            <li>Vue.js</li>
+                                            <li>Jquery</li>
+                                            <li>Bootstrap</li>
+                                        </ul>
+                                    </li>
+                                    <li>Back-end
+                                        <ul>
+                                            <li>Note.js</li>
+                                            <li>Express.js</li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                        </details>
+                        <details name="accordion">
+                            <summary>Bases de données</summary>
+                                <ul>
+                                    <li>MySQL</li>
+                                    <li>MongoDB</li>
+                                    <li>SQLite</li>
+                                </ul>
+                        </details>
+                        <details name="accordion">
+                            <summary>Outils de développement</summary>
+                                <ul>
+                                    <li>Git et Github</li>
+                                    <li>Babel</li>
+                                    <li>Visual Studio Code</li>
+                                </ul>
+                        </details>
+                    </div>
+                    <div>
+                        <details name="accordion">
+                            <summary>Conception Web</summary>
+                                <ul>
+                                    <li>Responsive Web Design</li>
+                                    <li>Connaissance des principes UX/UI</li>
+                                    <li>Adobe XD / Figma / Sketch</li>
+                                </ul>
+                        </details>
+                        <details name="accordion">
+                            <summary>Services Web</summary>
+                                <ul>
+                                    <li>APIs Rest</li>
+                                    <li>GraphQL</li>
+                                </ul>
+                        </details>
+                        <details name="accordion">
+                            <summary>Sécurité</summary>
+                                <ul>
+                                    <li>Principes de sécurité web (OWASP)</li>
+                                    <li>Gestion des cession et des cookies</li>
+                                    <li>Authentification et autorisations</li>
+                                    <li>SSL/TLS</li>
+                                </ul>
+                        </details>
+                        <details name="accordion">
+                            <summary>Autres compétences</summary>
+                        
+                                <ul>
+                                    <li>Testing et débogage</li>
+                                    <li>Performances et optimisation</li>
+                                    <li>SEO Search Engine Optimisation</li>
+                                    <li>Accessibilité web (WCAG)</li>
+                                    <li>Gestion de projet et collaboration en équipe</li>
+                                    <li>Veille technologique et apprentissage continu</li>
+                                </ul>
+                        </details>
+                    </div>
                 </div>
             </section>
-            <section>
-
+            <section id="projets">
+                <div id="divprojets">
+                    <h2>Mes projets</h2>
+                    <a href="#">Voir tous les projets</a>
+                </div>
+                <div id="divarticles">
+                    <article class="front-end">
+                        <img src="img/projet1.PNG" alt="projet1">
+                        <h3>Home Key - Intégration HTML & CSS</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Temporibus accusamus id distinctio exercitationem porro, aliquam corporis ipsum explicabo, asperiores quaerat molestiae, fugit officiis fuga sunt. Magnam commodi illo id molestias.</p>
+                        <a href="#">Lire la suite</a>
+                    </article>
+                    <article class="front-end">
+                        <img src="img/projet2.PNG" alt="projet2">
+                        <h3>Vividly - Intégration Mobile First</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Temporibus accusamus id distinctio exercitationem porro, aliquam corporis ipsum explicabo, asperiores quaerat molestiae, fugit officiis fuga sunt. Magnam commodi illo id molestias.</p>
+                        <a href="#">Lire la suite</a>
+                    </article>
+                    <article class="back-end">
+                        <img src="img/projet3.PNG" alt="projet3">
+                        <h3>Portfolio de Développeur Web</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Temporibus accusamus id distinctio exercitationem porro, aliquam corporis ipsum explicabo, asperiores quaerat molestiae, fugit officiis fuga sunt. Magnam commodi illo id molestias.</p>
+                        <a href="#">Lire la suite</a>
+                    </article>
+                </div>
             </section>
         </div>
     </main>
