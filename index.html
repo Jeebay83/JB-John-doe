@@ -3,46 +3,74 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/bfa717751c.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="css/style.css">
     <title>John doe</title>
 </head>
 <body>
     <header>
-        <div>
-            <img src="img/Logo.png" alt="logo site">
-            <p>Développeur Web et Web Mobile</p>
+        <div class="m-width">
+            <div>
+                <img src="img/Logo.png" alt="logo site">
+                <p>Développeur Web et Web Mobile</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="acc">Acceuil</a></li>
+                    <li><a href="#">Qui suis-je ?</a></li>
+                    <li><a href="#">Ma formation</a></li>
+                    <li><a href="#">Mes compétences</a></li>
+                    <li><a href="#">Mes projets</a></li>
+                    <li>
+                        <div class="contat">
+                            <input type="checkbox" id="contactez-moi">
+                            <label for="contactez-moi" class="contact-btn">Contactez-moi</label>
+                            <div class="contact-menu">
+                                <label for="contactez-moi" class="close"><i class="fa-solid fa-xmark"></i>
+                                </label>
+                                <h2>Me contacter</h2>
+                                <form action="#">
+                                    <p>Votre nom:</p>
+                                    <input type="text" placeholder="Votre nom" required>
+                                    <p>Votre email:</p>
+                                    <input type="text" placeholder="Votre email" required>
+                                    <p>Votre message:</p>
+                                    <textarea name="message" id="mess" placeholder="Votre message" required></textarea>
+                                    <button type="submit">Envoyer la demande</button>
+                                </form>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
         </div>
-        <nav>
-            <ul>
-                <li><a href="#" class="acc">Acceuil</a></li>
-                <li><a href="#">Qui suis-je ?</a></li>
-                <li><a href="#">Ma formation</a></li>
-                <li><a href="#">Mes compétences</a></li>
-                <li><a href="#">Mes projets</a></li>
-                <li>
-                    <div class="contat">
-                        <input type="checkbox" id="contactez-moi">
-                        <label for="contactez-moi">Contactez-moi</label>
-                    </div>
-                    <div class="contact-menu">
-                        <h2>Me contacter</h2>
-                        <form action="#">
-                            <p>Votre nom:</p>
-                            <input type="text" placeholder="Votre nom" required>
-                            <p>Votre email:</p>
-                            <input type="text" placeholder="Votre email" required>
-                            <p>Votre message:</p>
-                            <textarea name="message" id="mess" placeholder="Votre message" required></textarea>
-                            <button type="submit">Envoyer la demande</button>
-                        </form>
-                    </div>
-                    
-                </li>
-            </ul>
-        </nav>
     </header>
     <main>
+        <div class="m-width">
+            <section id="john">
+                <article>
+                    <h1>John Doe - Developpeur web et web mobile</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.Quasi minus, praesentium delectus asperiores molestiae omnis?
+                    Atque totam vero, molestias nihil laborum, molestiae ex sint quam dignissimos exercitationem doloribus quod officiis?<br> Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                    Incidunt consequatur totam iusto? Voluptate nemo sint esse fuga corporis obcaecati nostrum non dolor. Ex sed, reprehenderit officiis facilis placeat quod aliquid? <br>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ducimus vero non minus velit enim id nam distinctio!Fugit optio sunt voluptate eligendi distinctio rem. Debitis deleniti adipisci unde non fugiat. <br>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam autem temporibus perferendis quidem sunt ullam, obcaecati non magnam ad saepe assumenda, cupiditate molestias doloremque beatae!
+                    Omnis autem aut voluptatibus voluptate?Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem, fugiat iste molestiae nihil non sunt aut quae modi nisi aspernatur dolor, quod possimus excepturi, quos qui itaque necessitatibus delectus suscipit.</p>
+                    <input type="checkbox" id="contactez-moi2">
+                    <label for="contactez-moi2" class="contact-btn">Contactez-moi</label>
+                </article>
+                <img src="img/moi.png" alt="johndoepicture">
+            </section>
+            <section>
 
+            </section>
+            <section>
+
+            </section>
+            <section>
+
+            </section>
+        </div>
     </main>
     <footer>
         <p>Mon super site web !</p>
