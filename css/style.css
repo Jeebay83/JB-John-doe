@@ -87,20 +87,26 @@ h3{
     to{opacity: 1; transform: scale(1) translateX(0px);}
 }
 /* Header */
-header path{
-    fill:var(--orange);
-}
+
 header{
     background-color: var(--black);
-    padding: 0 15px;
+    padding: 15px 15px;
+    i{
+        color:var(--orange);
+    }
+    .fa-xmark{
+                font-size: 25px;
+    }
     nav{
         position: relative;
+        .fa-bars{
+            display: none;
+        }
     }
     >div{
         display: flex;
         justify-content: space-between;
         align-items: center;
-        padding:15px;
         margin: auto;
     }
     img{
@@ -129,8 +135,8 @@ header{
         flex-direction: column;
         width: 300px;
         position: absolute;
-        top: 10px;
         right: 0;
+        z-index: 99;
         h2{
             color:var(--black);
             font-size: 40px;
@@ -166,7 +172,6 @@ header{
         align-self: flex-end;
         cursor: pointer;
     }
-    
 }
 /* Main */
 Main{
@@ -200,7 +205,10 @@ Main{
                 display: none;
             }
             label{
-                padding: 10px;
+                padding: 5px 10px;
+            }
+            .fa-xmark{
+                font-size: 25px;
             }
             .contact-menu2{
                 display: none;
@@ -415,7 +423,7 @@ Main{
             .front-end::before{
                 content: "Front-end";
                 position: absolute;
-                top: 30px;
+                top: 40px;
                 left: 20px;
                 background-color: var(--black);
                 padding: 10px;
@@ -423,7 +431,7 @@ Main{
             .back-end::before{
                 content: "Back-end";
                 position: absolute;
-                top: 30px;
+                top: 40px;
                 left: 20px;
                 background-color: var(--black);
                 padding: 10px;
@@ -436,4 +444,18 @@ Footer{
     background-color: var(--vertdeau);
     padding: 15px;
     text-align: center;
+}
+
+/* Tablettes */
+@media screen and (max-width: 1024px){
+    header{
+        nav{
+            .fa-bars{
+                display: block;
+            }
+            ul{
+                display:none;
+            }
+        }
+    }
 }
