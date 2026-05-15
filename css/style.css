@@ -45,7 +45,9 @@ h3{
         background-color:var(--red);
         transition: all 0.3s ease-in-out;
     }
-
+img{
+    object-fit: cover;
+}
 
 .fade{
     opacity: 0;
@@ -291,7 +293,7 @@ Main{
                 padding:20px;
                 display: flex;
                 flex-direction: column;
-                width: 105%;
+                width: 88%;
                 right: 60px;
                 h3{
                     padding:20px 0;
@@ -325,7 +327,7 @@ Main{
                 padding:20px;
                 display: flex;
                 flex-direction: column;
-                width: 105%;
+                width: 88%;
                 h3{
                     padding:20px 0;
                 }
@@ -455,6 +457,64 @@ Footer{
             }
             ul{
                 display:none;
+            }
+        }
+    }
+    main{
+        #john{
+            grid-template-columns: repeat(1,1fr);
+            gap: 20px;
+            >article{
+                width: 100%;
+            }
+            img{
+                width: 50%;
+                margin: auto;
+            }
+        }
+        #projets{
+            #divarticles{
+                grid-template-columns: 1fr 1fr;
+                gap: 80px;
+            }
+            .back-end{
+                grid-column: 1/3;
+            }
+        }
+    }
+}
+
+/* mobile */
+@media screen and (max-width: 768px){
+    main{
+        #john{
+            img{
+                width: 100%;
+            }
+        }
+        #ma-formation{
+            #dev, #dev2{
+                grid-template-columns: 1fr;
+                >div{
+                    right: 5px;
+                }
+            }
+        }
+        #comp{
+            >div{
+                grid-template-columns: 1fr;
+                summary{
+                    display: block;
+                    margin-right: 8px;
+                }
+            }
+        }
+        #projets{
+            #divarticles{
+                grid-template-columns: 1fr;
+                .back-end{
+                    grid-column: 1/1;
+                }
             }
         }
     }
